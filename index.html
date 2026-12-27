@@ -65,8 +65,9 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
       <p class="intro">I build credit risk models from bank statements and LLM pipelines that turn unstructured text into features underwriters can use. At Piramal Finance, my XGBoost probability-of-default model enables underwriting for 50K+ new-to-credit and thin-bureau customers.</p>
       <div class="cta">
         <a class="btn main" href="mailto:devisricharan1250@gmail.com">Email me</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/seemala-devi-sri-charan-3954b424b/">LinkedIn</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/devisricharan/">LinkedIn</a>
         <a class="btn ghost" href="https://github.com/devisricharan1250-stack">GitHub</a>
+        <a class="btn ghost" href="https://devisricharan1250-stack.github.io/Devi_Sri_Charan_Seemala_Resume.pdf">Download resume</a>
       </div>
       <p class="where">Bengaluru, India · devisricharan1250@gmail.com</p>
     </div>
@@ -316,7 +317,14 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
   <div class="wrap">
     <h2>Skills</h2>
     <p class="lede">What I use day to day, grouped by the kind of work it does.</p>
-    <div class="sgrid" id="sgrid"></div>
+    <div class="sgrid" id="sgrid">
+      <div class="sk hl"><h3>Machine learning</h3><div class="chips"><span>XGBoost</span><span>Scikit-Learn</span><span>Credit risk modeling (PD)</span><span>Feature engineering</span><span>Feature selection</span><span>Optuna</span><span>SHAP / explainability</span><span>A/B testing</span><span>Monte Carlo simulations</span></div></div>
+      <div class="sk"><h3>NLP and LLMs</h3><div class="chips"><span>LLM-based information extraction</span><span>RAG</span><span>Prompting</span><span>Sentence-Transformers</span><span>ChromaDB</span><span>OpenAI</span><span>Claude API</span></div></div>
+      <div class="sk"><h3>Time series</h3><div class="chips"><span>ARIMA</span><span>Prophet</span><span>LSTM</span></div></div>
+      <div class="sk"><h3>Deep learning</h3><div class="chips"><span>PyTorch</span><span>Keras</span></div></div>
+      <div class="sk"><h3>Model monitoring and backend</h3><div class="chips"><span>PSI/CSI monitoring</span><span>MLflow</span><span>FastAPI</span><span>AWS (S3)</span><span>MySQL</span><span>SQLite</span></div></div>
+      <div class="sk"><h3>Languages, data and tools</h3><div class="chips"><span>Python</span><span>SQL</span><span>C++</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Plotly</span><span>Seaborn</span><span>Excel</span><span>Git</span><span>Jupyter</span><span>VS Code</span></div></div>
+    </div>
   </div>
 </section>
 
@@ -375,8 +383,9 @@ footer a{color:#fff}
     </div>
     <div class="clist">
       <div class="crow"><span>Email</span><a href="mailto:devisricharan1250@gmail.com">devisricharan1250@gmail.com</a><button type="button" id="copy-email" data-v="devisricharan1250@gmail.com">Copy</button></div>
-      <div class="crow"><span>LinkedIn</span><a href="https://www.linkedin.com/in/seemala-devi-sri-charan-3954b424b/">seemala-devi-sri-charan</a><span></span></div>
+      <div class="crow"><span>LinkedIn</span><a href="https://www.linkedin.com/in/devisricharan/">devisricharan</a><span></span></div>
       <div class="crow"><span>GitHub</span><a href="https://github.com/devisricharan1250-stack">devisricharan1250-stack</a><span></span></div>
+      <div class="crow"><span>Resume</span><a href="https://devisricharan1250-stack.github.io/Devi_Sri_Charan_Seemala_Resume.pdf">Download resume (PDF)</a><span></span></div>
       <div class="crow"><span>Location</span><a href="#contact" style="pointer-events:none">Bengaluru, India</a><span></span></div>
     </div>
   </div>
@@ -385,17 +394,6 @@ footer a{color:#fff}
 
 <script>
 {
-  const groups = [
-    {t:"Machine learning", hl:true, s:["XGBoost","Scikit-Learn","Credit risk modeling (PD)","Feature engineering","Feature selection","Optuna","SHAP / explainability","A/B testing","Monte Carlo simulations"]},
-    {t:"NLP and LLMs", s:["LLM-based information extraction","RAG","Prompting","Sentence-Transformers","ChromaDB","OpenAI","Claude API"]},
-    {t:"Time series", s:["ARIMA","Prophet","LSTM"]},
-    {t:"Deep learning", s:["PyTorch","Keras"]},
-    {t:"Model monitoring and backend", s:["PSI/CSI monitoring","MLflow","FastAPI","AWS (S3)","MySQL","SQLite"]},
-    {t:"Languages, data and tools", s:["Python","SQL","C++","Pandas","NumPy","Matplotlib","Plotly","Seaborn","Excel","Git","Jupyter","VS Code"]}
-  ];
-  document.getElementById('sgrid').innerHTML = groups.map(g =>
-    `<div class="sk${g.hl?' hl':''}"><h3>${g.t}</h3><div class="chips">${g.s.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
-
   const b = document.getElementById('copy-email');
   b.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(b.dataset.v); b.textContent = 'Copied'; }
