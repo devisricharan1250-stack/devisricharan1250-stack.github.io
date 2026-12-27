@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devi Sri Charan portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a data scientist working on credit risk models and LLM systems. Visitors read about experience, projects, skills and education, and find contact links. It looks like a bold cobalt-blue poster with an illustrated bank statement flowing into a model and a risk score. Also known as a personal homepage, CV site or developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f22);--ink:light-dark(#12141c,#eef0f8);--mute:light-dark(#545b70,#a9b0c8);--panel:light-dark(#f1f3fa,#141a35);--line:light-dark(#dde2ee,#252c4d);--cob:light-dark(#2443d8,#1a2785);--cob2:light-dark(#1b33ad,#121c62);--acc:light-dark(#ff5a36,#ff7d5e);--soft:light-dark(#e8ecff,#1b2350)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:66ch;margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--cob2);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding-inline:max(5vw,16px);max-width:none}
+nav b{font-weight:700;font-size:17px;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:#dfe5ff}
+nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+@media(max-width:640px){nav b{display:none}nav .links{margin-left:0}}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Devi Sri Charan Seemala</b>
+  <div class="links">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:var(--cob);color:#fff;padding-top:clamp(36px,5vw,72px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);letter-spacing:-.02em;line-height:1.02}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;margin:16px 0 0;color:#fff}
+.hero p.intro{color:#dbe2ff;max-width:56ch;margin:14px 0 0;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.main{background:var(--acc);color:#1a0a05}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn:hover{filter:brightness(1.06)}.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.where{margin-top:18px;color:#c6d0ff;font-size:15px}
+.art{align-self:end}
+.art svg{display:block;width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.art{max-width:620px}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1>Devi Sri Charan Seemala</h1>
+      <p class="role">Data Scientist · Credit risk and LLM systems</p>
+      <p class="intro">I build credit risk models from bank statements and LLM pipelines that turn unstructured text into features underwriters can use. At Piramal Finance, my XGBoost probability-of-default model enables underwriting for 50K+ new-to-credit and thin-bureau customers.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:devisricharan1250@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/seemala-devi-sri-charan-3954b424b/">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/devisricharan1250-stack">GitHub</a>
+      </div>
+      <p class="where">Bengaluru, India · devisricharan1250@gmail.com</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 640 460" role="img">
+        <defs>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b5cff"/><stop offset="1" stop-color="#2443d8" stop-opacity="0"/></linearGradient>
+          <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9edfb"/></linearGradient>
+          <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1fc"/></linearGradient>
+        </defs>
+        <ellipse cx="330" cy="300" rx="300" ry="150" fill="url(#glow)" opacity=".55"/>
+        <!-- bank statement -->
+        <g transform="translate(40 70) rotate(-6)">
+          <rect x="10" y="14" width="210" height="300" rx="14" fill="#0e1f8c" opacity=".45"/>
+          <rect width="210" height="300" rx="14" fill="url(#paper)"/>
+          <rect x="0" y="0" width="210" height="54" rx="14" fill="#dfe5ff"/>
+          <rect x="0" y="40" width="210" height="14" fill="#dfe5ff"/>
+          <text x="18" y="33" font-family="Schibsted Grotesk,sans-serif" font-size="15" font-weight="700" fill="#1b2a8f">Bank statement</text>
+          <g font-family="Schibsted Grotesk,sans-serif" font-size="10.5" fill="#55607d">
+            <text x="18" y="80">UPI/DR/ZOMATO</text><text x="192" y="80" text-anchor="end" fill="#c23a1d">- 412</text>
+            <text x="18" y="108">NEFT CR SALARY</text><text x="192" y="108" text-anchor="end" fill="#1f7a46">+ 48,000</text>
+            <text x="18" y="136">ACH D- EMI</text><text x="192" y="136" text-anchor="end" fill="#c23a1d">- 6,200</text>
+            <text x="18" y="164">ATM WDL</text><text x="192" y="164" text-anchor="end" fill="#c23a1d">- 2,000</text>
+            <text x="18" y="192">UPI/CR/TRANSFER</text><text x="192" y="192" text-anchor="end" fill="#1f7a46">+ 1,500</text>
+          </g>
+          <g stroke="#e3e7f3" stroke-width="1"><line x1="18" x2="192" y1="90" y2="90"/><line x1="18" x2="192" y1="118" y2="118"/><line x1="18" x2="192" y1="146" y2="146"/><line x1="18" x2="192" y1="174" y2="174"/><line x1="18" x2="192" y1="202" y2="202"/></g>
+          <rect x="18" y="222" width="120" height="8" rx="4" fill="#dfe4f2"/><rect x="18" y="240" width="160" height="8" rx="4" fill="#dfe4f2"/><rect x="18" y="258" width="96" height="8" rx="4" fill="#dfe4f2"/>
+        </g>
+        <!-- flow -->
+        <path d="M262 190 C 300 170, 318 170, 352 168" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <text x="356" y="76" font-family="Schibsted Grotesk,sans-serif" font-size="14" font-weight="600" fill="#e4e9ff">5000+ features → 47 selected</text>
+        <!-- model tree -->
+        <g transform="translate(352 92)">
+          <rect x="8" y="12" width="250" height="168" rx="18" fill="#0e1f8c" opacity=".4"/>
+          <rect width="250" height="168" rx="18" fill="url(#card)"/>
+          <text x="18" y="30" font-family="Schibsted Grotesk,sans-serif" font-size="14" font-weight="700" fill="#1b2a8f">XGBoost</text>
+          <g stroke="#9aa8e6" stroke-width="2" fill="none"><path d="M125 56 L70 98"/><path d="M125 56 L180 98"/><path d="M70 110 L40 146"/><path d="M70 110 L100 146"/><path d="M180 110 L150 146"/><path d="M180 110 L210 146"/></g>
+          <circle cx="125" cy="52" r="12" fill="#2443d8"/><circle cx="70" cy="104" r="10" fill="#4f6bff"/><circle cx="180" cy="104" r="10" fill="#4f6bff"/>
+          <g fill="#ffb19e"><circle cx="40" cy="150" r="8"/><circle cx="150" cy="150" r="8"/></g>
+          <g fill="#ff5a36"><circle cx="100" cy="150" r="8"/><circle cx="210" cy="150" r="8"/></g>
+        </g>
+        <!-- score card -->
+        <path d="M478 268 L478 300" stroke="#ffffff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <g transform="translate(372 300)">
+          <rect x="8" y="12" width="240" height="132" rx="18" fill="#0e1f8c" opacity=".4"/>
+          <rect width="240" height="132" rx="18" fill="url(#card)"/>
+          <text x="18" y="30" font-family="Schibsted Grotesk,sans-serif" font-size="14" font-weight="700" fill="#1b2a8f">Probability of default</text>
+          <path d="M54 118 A 66 66 0 0 1 186 118" fill="none" stroke="#e1e6f6" stroke-width="14" stroke-linecap="round"/>
+          <path d="M54 118 A 66 66 0 0 1 82.1 63.9" fill="none" stroke="#ff5a36" stroke-width="14" stroke-linecap="round"/>
+          <line x1="120" y1="118" x2="92" y2="80" stroke="#12141c" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="120" cy="118" r="7" fill="#12141c"/>
+        </g>
+        <!-- llm note -->
+        <g transform="translate(120 382) rotate(4)">
+          <rect x="6" y="8" width="200" height="62" rx="12" fill="#0e1f8c" opacity=".4"/>
+          <rect width="200" height="62" rx="12" fill="#ffd9cf"/>
+          <text x="16" y="26" font-family="Schibsted Grotesk,sans-serif" font-size="12.5" font-weight="700" fill="#5b1d0e">Discussion notes → LLM</text>
+          <text x="16" y="46" font-family="Schibsted Grotesk,sans-serif" font-size="11.5" fill="#7a3a28">structured credit features</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.figs{background:var(--cob2);color:#fff;padding-block:clamp(22px,3vw,34px)}
+.figs .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.fig b{display:block;font-size:clamp(26px,3vw,38px);font-weight:800;line-height:1.05;color:#fff}
+.fig span{display:block;color:#c9d2ff;font-size:14.5px;margin-top:6px;line-height:1.35}
+.fig:first-child b{color:var(--acc)}
+@media(max-width:900px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fig:last-child{grid-column:1/-1}}
+</style>
+<section class="band figs" aria-label="Key results">
+  <div class="wrap">
+    <div class="fig"><b>50K+</b><span>NTC and thin-bureau customers made underwritable</span></div>
+    <div class="fig"><b>~0.70</b><span>OOT ROC-AUC, with under 4% AUC drop</span></div>
+    <div class="fig"><b>5000+ → 47</b><span>behavioural features engineered and selected</span></div>
+    <div class="fig"><b>40%</b><span>less underwriter analysis time with automated cash flow statements</span></div>
+    <div class="fig"><b>9.23/10</b><span>GPA, B.Tech CSE, NIT Raipur</span></div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about p{margin:0 0 14px;max-width:66ch}
+.traits{display:grid;gap:12px;margin-top:22px}
+.trait{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:16px 18px;background:var(--panel);border-radius:14px}
+.trait i{width:34px;height:34px;border-radius:10px;background:var(--cob);display:grid;place-items:center;font-style:normal;color:#fff;font-weight:800}
+.trait b{display:block}
+.trait span{color:var(--mute);font-size:15.5px}
+@media(max-width:800px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About</h2>
+      <p class="lede">Data Scientist at Piramal Finance, Bengaluru, since June 2025, after a six-month internship there.</p>
+    </div>
+    <div>
+      <p>I work where lending meets data. Most of my work starts from a raw bank statement: parsing it, classifying every narration, engineering behavioural signals, and turning them into a probability-of-default model that underwriters can act on for customers with little or no credit history.</p>
+      <p>Alongside classical ML, I build with LLMs: extraction pipelines that read free-form personal discussion notes and return structured credit features, and retrieval-augmented apps that answer questions over documents with citations.</p>
+      <div class="traits">
+        <div class="trait"><i>1</i><div><b>Building models</b><span>From feature engineering on thousands of transactions to tuned, monitored models in production.</span></div></div>
+        <div class="trait"><i>2</i><div><b>Explaining them to business teams</b><span>Turning model behaviour into decisions that underwriters and risk teams can use.</span></div></div>
+        <div class="trait"><i>3</i><div><b>Understanding why things work</b><span>The part that keeps me most motivated, and why I learn each topic from first principles.</span></div></div>
+      </div>
+      <p style="margin-top:18px;color:var(--mute)">Languages: English, Hindi, Telugu.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--panel)}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,4vw,48px);padding-top:34px;margin-top:34px;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;margin-top:28px;padding-top:0}
+.when{font-weight:600;color:var(--cob)}
+:root[data-theme=dark] .when{color:#8ea2ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .when{color:#8ea2ff}}
+.job h3{font-size:clamp(22px,2.4vw,28px)}
+.org{color:var(--mute);margin-top:6px}
+.work{display:grid;gap:16px}
+.work article{background:var(--bg);border-radius:16px;padding:20px 22px;border:1px solid var(--line)}
+.work h4{margin:0 0 10px;font-size:17.5px;line-height:1.3}
+.work ul{margin:0;padding-left:20px;display:grid;gap:7px}
+.work li::marker{color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13.5px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
+@media(max-width:760px){.job{grid-template-columns:1fr}}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lede">Two roles at Piramal Finance: credit risk modelling from bank statements, and LLM-based extraction for underwriting.</p>
+
+    <div class="job">
+      <div>
+        <div class="when">Jun 2025 – Present</div>
+        <h3 style="margin-top:8px">Data Scientist</h3>
+        <div class="org">Piramal Finance · Bengaluru, India</div>
+      </div>
+      <div class="work">
+        <article>
+          <h4>Bank Statement Analysis (BSA) – Credit Risk Modelling</h4>
+          <ul>
+            <li>Built an end-to-end BSA credit risk model with XGBoost that predicts probability of default from transaction-level behaviour, enabling underwriting for 50K+ NTC and thin-bureau customers.</li>
+            <li>Engineered 5000+ behavioural features and reduced them to 47 with feature selection and Optuna hyperparameter tuning.</li>
+            <li>Validated the model out-of-time: ROC-AUC ~0.70 with under 4% AUC drop, KS ~30+.</li>
+            <li>Built an NLP pipeline that parses bank narrations and classifies transactions into income, expenses and transfers, improving classification accuracy by 5%.</li>
+            <li>Monitored the production model with PSI/CSI, tracking data drift and model stability over time for model governance.</li>
+          </ul>
+          <div class="tags"><span>XGBoost</span><span>Optuna</span><span>Feature engineering</span><span>NLP</span><span>PSI/CSI</span></div>
+        </article>
+        <article>
+          <h4>Cash Flow Statement Generation from Bank Statements</h4>
+          <ul>
+            <li>Automated parsing of bank statements and classification of transactions into operating, investing and financing buckets, cutting underwriter analysis time by 40% and removing manual transaction review.</li>
+            <li>Generated structured, person-level cash flow statements that surface liquidity and repayment capacity for credit decisions.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Pipeline automation</span><span>Credit decisioning</span></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="job">
+      <div>
+        <div class="when">Jan 2025 – Jun 2025</div>
+        <h3 style="margin-top:8px">Data Scientist Intern</h3>
+        <div class="org">Piramal Finance · Bengaluru, India</div>
+      </div>
+      <div class="work">
+        <article>
+          <h4>Risk Prediction on Personal Discussion Data (NLP and LLM-based Extraction)</h4>
+          <ul>
+            <li>Built an LLM-based information-extraction pipeline that prompts a pre-trained LLM to turn free-form personal discussion notes into structured, credit-relevant features, improving downstream model performance by 2.5%.</li>
+            <li>Designed the pipeline that converts unstructured LLM outputs into structured features for decision-tree credit risk scoring.</li>
+            <li>Extracted customer turnover signals from unstructured notes, improving underwriting decision quality.</li>
+          </ul>
+          <div class="tags"><span>LLMs</span><span>Prompting</span><span>Information extraction</span><span>Decision trees</span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.projs{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+.proj{border-radius:20px;overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg)}
+.proj .top{background:var(--cob);color:#fff;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;justify-content:center}
+.proj .top small{color:#c9d2ff;font-size:14px}
+.proj .top h3{font-size:clamp(22px,2.4vw,28px);margin-top:6px}
+.proj .top svg{display:block;width:100%;height:auto;margin-top:22px}
+.proj .body{padding:clamp(22px,3vw,36px);display:grid;gap:14px;align-content:center}
+.proj ul{margin:0;padding-left:20px;display:grid;gap:7px}
+.proj li::marker{color:var(--acc)}
+.proj .link{font-weight:600;color:var(--acc);text-decoration:none;margin-top:4px}
+.proj .link:hover{text-decoration:underline}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lede">A personal build on GitHub: a retrieval-augmented generation app that answers questions over your own documents, with citations.</p>
+    <div class="projs">
+
+      <div class="proj">
+        <div class="top">
+          <small>Mar 2026 · Python, FastAPI, ChromaDB, Sentence-Transformers, Claude API</small>
+          <h3>RAG Document Q&amp;A Chat Application</h3>
+          <svg viewBox="0 0 520 120" aria-hidden="true">
+            <g font-family="Schibsted Grotesk,sans-serif" font-size="13" font-weight="600">
+              <rect x="0" y="22" width="100" height="74" rx="12" fill="#ffffff"/><text x="50" y="54" text-anchor="middle" fill="#1b2a8f">Documents</text><text x="50" y="74" text-anchor="middle" fill="#55607d" font-weight="400" font-size="11.5">uploaded files</text>
+              <rect x="138" y="22" width="100" height="74" rx="12" fill="#dfe5ff"/><text x="188" y="54" text-anchor="middle" fill="#1b2a8f">Chunk +</text><text x="188" y="72" text-anchor="middle" fill="#1b2a8f">embed</text>
+              <rect x="276" y="22" width="100" height="74" rx="12" fill="#dfe5ff"/><text x="326" y="54" text-anchor="middle" fill="#1b2a8f">ChromaDB</text><text x="326" y="72" text-anchor="middle" fill="#55607d" font-weight="400" font-size="11.5">top-k cosine</text>
+              <rect x="414" y="22" width="106" height="74" rx="12" fill="#ff5a36"/><text x="467" y="54" text-anchor="middle" fill="#1a0a05">Answer</text><text x="467" y="72" text-anchor="middle" fill="#1a0a05" font-weight="400" font-size="11.5">with citations</text>
+            </g>
+            <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"><path d="M104 59 H132"/><path d="M242 59 H270"/><path d="M380 59 H408"/></g>
+          </svg>
+        </div>
+        <div class="body">
+          <ul>
+            <li>End-to-end retrieval-augmented generation app that answers natural-language questions over user-uploaded documents.</li>
+            <li>Grounds every response in retrieved passages with inline source citations to minimize hallucination.</li>
+            <li>Retrieval built from scratch: overlap-based chunking, local sentence-transformer embeddings and cosine-similarity top-k search over a persistent ChromaDB vector store.</li>
+            <li>Provider-agnostic LLM layer behind a FastAPI REST backend and a lightweight web UI, with endpoints for document ingestion and chat.</li>
+          </ul>
+          <a class="link" href="https://github.com/devisricharan1250-stack/RAG-Chatbot">View on GitHub →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--panel)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.sk{background:var(--bg);border-radius:16px;padding:20px 22px;border:1px solid var(--line)}
+.sk h3{font-size:18px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font-size:14.5px;padding:6px 12px;border-radius:999px;background:var(--soft)}
+.sk.hl{background:var(--cob);color:#fff;border-color:transparent}
+.sk.hl .chips span{background:rgba(255,255,255,.16);color:#fff}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}}
+</style>
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lede">What I use day to day, grouped by the kind of work it does.</p>
+    <div class="sgrid" id="sgrid"></div>
+  </div>
+</section>
+
+<style>
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.degree{background:var(--cob);color:#fff;border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.degree h3{font-size:clamp(22px,2.4vw,28px)}
+.degree p{margin:8px 0 0;color:#d3dbff}
+.gpa{text-align:center}
+.gpa b{display:block;font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;color:var(--acc)}
+.gpa span{font-size:14px;color:#d3dbff}
+@media(max-width:800px){.edu .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band edu" id="education">
+  <div class="wrap">
+    <div>
+      <h2>Education</h2>
+      <p class="lede">Computer Science Engineering at NIT Raipur, graduated June 2025.</p>
+    </div>
+    <div>
+      <div class="degree">
+        <div>
+          <h3>Bachelor of Technology, Computer Science Engineering</h3>
+          <p>National Institute of Technology (NIT) Raipur · Raipur, India</p>
+          <p>Dec 2021 – Jun 2025</p>
+        </div>
+        <div class="gpa"><b>9.23</b><span>GPA out of 10</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--cob);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#d6ddff;max-width:56ch}
+.clist{display:grid;gap:10px}
+.crow{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:center;background:rgba(255,255,255,.1);border-radius:14px;padding:12px 14px;min-height:56px}
+.crow span{color:#c6d0ff;font-size:14.5px}
+.crow a{color:#fff;font-weight:600;overflow-wrap:anywhere;text-decoration:none}
+.crow a:hover{text-decoration:underline}
+.crow button{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:#1b2a8f;cursor:pointer}
+.crow button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:800px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.crow{grid-template-columns:minmax(0,1fr) auto}.crow span{grid-column:1/-1}}
+footer{background:var(--cob2);color:#c6d0ff;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:#fff}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm happy to talk about credit risk modelling, bank-statement analytics, LLM extraction or retrieval systems. Email is the fastest way to reach me.</p>
+    </div>
+    <div class="clist">
+      <div class="crow"><span>Email</span><a href="mailto:devisricharan1250@gmail.com">devisricharan1250@gmail.com</a><button type="button" id="copy-email" data-v="devisricharan1250@gmail.com">Copy</button></div>
+      <div class="crow"><span>LinkedIn</span><a href="https://www.linkedin.com/in/seemala-devi-sri-charan-3954b424b/">seemala-devi-sri-charan</a><span></span></div>
+      <div class="crow"><span>GitHub</span><a href="https://github.com/devisricharan1250-stack">devisricharan1250-stack</a><span></span></div>
+      <div class="crow"><span>Location</span><a href="#contact" style="pointer-events:none">Bengaluru, India</a><span></span></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Devi Sri Charan Seemala · Data Scientist</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+  const groups = [
+    {t:"Machine learning", hl:true, s:["XGBoost","Scikit-Learn","Credit risk modeling (PD)","Feature engineering","Feature selection","Optuna","SHAP / explainability","A/B testing","Monte Carlo simulations"]},
+    {t:"NLP and LLMs", s:["LLM-based information extraction","RAG","Prompting","Sentence-Transformers","ChromaDB","OpenAI","Claude API"]},
+    {t:"Time series", s:["ARIMA","Prophet","LSTM"]},
+    {t:"Deep learning", s:["PyTorch","Keras"]},
+    {t:"Model monitoring and backend", s:["PSI/CSI monitoring","MLflow","FastAPI","AWS (S3)","MySQL","SQLite"]},
+    {t:"Languages, data and tools", s:["Python","SQL","C++","Pandas","NumPy","Matplotlib","Plotly","Seaborn","Excel","Git","Jupyter","VS Code"]}
+  ];
+  document.getElementById('sgrid').innerHTML = groups.map(g =>
+    `<div class="sk${g.hl?' hl':''}"><h3>${g.t}</h3><div class="chips">${g.s.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+  const b = document.getElementById('copy-email');
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.v); b.textContent = 'Copied'; }
+    catch (e) { b.textContent = 'Select to copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+  });
+}
+</script>
+</body>
+</html>
