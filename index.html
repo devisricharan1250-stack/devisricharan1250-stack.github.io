@@ -145,7 +145,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
     <div class="fig"><b>80K+</b><span>customers' bank statements used to build the PD models</span></div>
     <div class="fig"><b>0.73 / 0.71</b><span>OOT ROC-AUC, salaried and self-employed models</span></div>
     <div class="fig"><b>5000+ → 47</b><span>behavioural features engineered and selected</span></div>
-    <div class="fig"><b>40%</b><span>less underwriter analysis time with automated cash flow statements</span></div>
+    <div class="fig"><b>+2.5 pts</b><span>AUC on a business loan risk model from LLM-extracted features</span></div>
     <div class="fig"><b>9.23/10</b><span>GPA, B.Tech CSE, NIT Raipur</span></div>
   </div>
 </section>
@@ -215,7 +215,8 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
             <li>Built end-to-end XGBoost probability-of-default models on 80K+ customers' bank statements, independent of bureau features, used to score NTC and thin-bureau customers.</li>
             <li>Proposed and built separate salaried and self-employed models to capture their different income patterns.</li>
             <li>Engineered 5000+ behavioural features and reduced them to 47 using iterative XGBoost feature importance, then tuned hyperparameters with Optuna.</li>
-            <li>Validated out-of-time (May–Jul 2024): ROC-AUC 0.73 for salaried and 0.71 for self-employed, KS ~30, with under 4% performance drop.</li>
+            <li>Validated out-of-time (May–Jul 2024): ROC-AUC 0.73 for salaried and 0.71 for self-employed, with KS ~30 and under 4% performance drop on the self-employed model.</li>
+            <li>Deployed in business loan underwriting to flag high-risk applicants.</li>
             <li>Built an LLM pipeline that extracts the template of each bank narration and uses it to categorize transactions into income, expenses and transfers, reaching ~80% accuracy on human-annotated narrations.</li>
             <li>Monitored the production model with PSI/CSI, tracking data drift and model stability over time for model governance.</li>
           </ul>
@@ -224,7 +225,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
         <article>
           <h4>Cash Flow Statement Generation from Bank Statements</h4>
           <ul>
-            <li>Automated parsing of bank statements and classification of transactions into operating, investing and financing buckets, cutting underwriter analysis time by 40% and removing manual transaction review.</li>
+            <li>Automated parsing of bank statements and classification of transactions into operating, investing and financing buckets, reducing underwriter analysis time.</li>
             <li>Generated structured, person-level cash flow statements that surface liquidity and repayment capacity for credit decisions.</li>
           </ul>
           <div class="tags"><span>Python</span><span>Pipeline automation</span><span>Credit decisioning</span></div>
@@ -244,7 +245,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
           <ul>
             <li>Built an LLM-based information-extraction pipeline that prompts a pre-trained LLM to turn free-form personal discussion notes into structured, credit-relevant features, improving a business loan risk model's AUC by 2.5 points.</li>
             <li>Designed the pipeline that converts unstructured LLM outputs into structured features for decision-tree credit risk scoring.</li>
-            <li>Validated extracted fields such as customer turnover against human-annotated notes, refining prompts based on the results.</li>
+            <li>Validated extracted fields such as customer turnover against ~1,000 human-annotated notes, refining prompts until accuracy reached ~85%.</li>
           </ul>
           <div class="tags"><span>LLMs</span><span>Prompting</span><span>Information extraction</span><span>Decision trees</span></div>
         </article>
