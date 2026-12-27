@@ -62,7 +62,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
     <div class="copy">
       <h1>Devi Sri Charan Seemala</h1>
       <p class="role">Data Scientist · Credit risk and LLM systems</p>
-      <p class="intro">I build credit risk models from bank statements and LLM pipelines that turn unstructured text into features underwriters can use. At Piramal Finance, my XGBoost probability-of-default model enables underwriting for 50K+ new-to-credit and thin-bureau customers.</p>
+      <p class="intro">I build credit risk models from bank statements and LLM pipelines that turn unstructured text into features underwriters can use. At Piramal Finance, my XGBoost probability-of-default models, built on 80K+ customers' bank statements, are used to score new-to-credit and thin-bureau customers.</p>
       <div class="cta">
         <a class="btn main" href="mailto:devisricharan1250@gmail.com">Email me</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/devisricharan/">LinkedIn</a>
@@ -142,8 +142,8 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
 </style>
 <section class="band figs" aria-label="Key results">
   <div class="wrap">
-    <div class="fig"><b>50K+</b><span>NTC and thin-bureau customers made underwritable</span></div>
-    <div class="fig"><b>~0.70</b><span>OOT ROC-AUC, with under 4% AUC drop</span></div>
+    <div class="fig"><b>80K+</b><span>customers' bank statements used to build the PD models</span></div>
+    <div class="fig"><b>0.73 / 0.71</b><span>OOT ROC-AUC, salaried and self-employed models</span></div>
     <div class="fig"><b>5000+ → 47</b><span>behavioural features engineered and selected</span></div>
     <div class="fig"><b>40%</b><span>less underwriter analysis time with automated cash flow statements</span></div>
     <div class="fig"><b>9.23/10</b><span>GPA, B.Tech CSE, NIT Raipur</span></div>
@@ -212,13 +212,14 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
         <article>
           <h4>Bank Statement Analysis (BSA) – Credit Risk Modelling</h4>
           <ul>
-            <li>Built an end-to-end BSA credit risk model with XGBoost that predicts probability of default from transaction-level behaviour, enabling underwriting for 50K+ NTC and thin-bureau customers.</li>
-            <li>Engineered 5000+ behavioural features and reduced them to 47 with feature selection and Optuna hyperparameter tuning.</li>
-            <li>Validated the model out-of-time: ROC-AUC ~0.70 with under 4% AUC drop, KS ~30+.</li>
-            <li>Built an NLP pipeline that parses bank narrations and classifies transactions into income, expenses and transfers, improving classification accuracy by 5%.</li>
+            <li>Built end-to-end XGBoost probability-of-default models on 80K+ customers' bank statements, independent of bureau features, used to score NTC and thin-bureau customers.</li>
+            <li>Proposed and built separate salaried and self-employed models to capture their different income patterns.</li>
+            <li>Engineered 5000+ behavioural features and reduced them to 47 using iterative XGBoost feature importance, then tuned hyperparameters with Optuna.</li>
+            <li>Validated out-of-time (May–Jul 2024): ROC-AUC 0.73 for salaried and 0.71 for self-employed, KS ~30, with under 4% performance drop.</li>
+            <li>Built an LLM pipeline that extracts the template of each bank narration and uses it to categorize transactions into income, expenses and transfers, reaching ~80% accuracy on human-annotated narrations.</li>
             <li>Monitored the production model with PSI/CSI, tracking data drift and model stability over time for model governance.</li>
           </ul>
-          <div class="tags"><span>XGBoost</span><span>Optuna</span><span>Feature engineering</span><span>NLP</span><span>PSI/CSI</span></div>
+          <div class="tags"><span>XGBoost</span><span>Optuna</span><span>Feature engineering</span><span>LLMs</span><span>PSI/CSI</span></div>
         </article>
         <article>
           <h4>Cash Flow Statement Generation from Bank Statements</h4>
@@ -241,9 +242,9 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
         <article>
           <h4>Risk Prediction on Personal Discussion Data (NLP and LLM-based Extraction)</h4>
           <ul>
-            <li>Built an LLM-based information-extraction pipeline that prompts a pre-trained LLM to turn free-form personal discussion notes into structured, credit-relevant features, improving downstream model performance by 2.5%.</li>
+            <li>Built an LLM-based information-extraction pipeline that prompts a pre-trained LLM to turn free-form personal discussion notes into structured, credit-relevant features, improving a business loan risk model's AUC by 2.5 points.</li>
             <li>Designed the pipeline that converts unstructured LLM outputs into structured features for decision-tree credit risk scoring.</li>
-            <li>Extracted customer turnover signals from unstructured notes, improving underwriting decision quality.</li>
+            <li>Validated extracted fields such as customer turnover against human-annotated notes, refining prompts based on the results.</li>
           </ul>
           <div class="tags"><span>LLMs</span><span>Prompting</span><span>Information extraction</span><span>Decision trees</span></div>
         </article>
@@ -318,11 +319,11 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);c
     <h2>Skills</h2>
     <p class="lede">What I use day to day, grouped by the kind of work it does.</p>
     <div class="sgrid" id="sgrid">
-      <div class="sk hl"><h3>Machine learning</h3><div class="chips"><span>XGBoost</span><span>Scikit-Learn</span><span>Credit risk modeling (PD)</span><span>Feature engineering</span><span>Feature selection</span><span>Optuna</span><span>SHAP / explainability</span><span>A/B testing</span><span>Monte Carlo simulations</span></div></div>
+      <div class="sk hl"><h3>Machine learning</h3><div class="chips"><span>XGBoost</span><span>Scikit-Learn</span><span>Credit risk modeling (PD)</span><span>Feature engineering</span><span>Feature selection</span><span>Optuna</span><span>SHAP / explainability</span><span>A/B testing</span></div></div>
       <div class="sk"><h3>NLP and LLMs</h3><div class="chips"><span>LLM-based information extraction</span><span>RAG</span><span>Prompting</span><span>Sentence-Transformers</span><span>ChromaDB</span><span>OpenAI</span><span>Claude API</span></div></div>
       <div class="sk"><h3>Time series</h3><div class="chips"><span>ARIMA</span><span>Prophet</span><span>LSTM</span></div></div>
       <div class="sk"><h3>Deep learning</h3><div class="chips"><span>PyTorch</span><span>Keras</span></div></div>
-      <div class="sk"><h3>Model monitoring and backend</h3><div class="chips"><span>PSI/CSI monitoring</span><span>MLflow</span><span>FastAPI</span><span>AWS (S3)</span><span>MySQL</span><span>SQLite</span></div></div>
+      <div class="sk"><h3>Model monitoring and backend</h3><div class="chips"><span>PSI/CSI monitoring</span><span>FastAPI</span><span>AWS (S3)</span><span>MySQL</span><span>SQLite</span></div></div>
       <div class="sk"><h3>Languages, data and tools</h3><div class="chips"><span>Python</span><span>SQL</span><span>C++</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Plotly</span><span>Seaborn</span><span>Excel</span><span>Git</span><span>Jupyter</span><span>VS Code</span></div></div>
     </div>
   </div>
